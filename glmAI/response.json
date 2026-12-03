@@ -1,0 +1,28 @@
+{
+    "choices": [
+        {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+                "content": "\nHello! I am Jarvis, Tony Stark's AI assistant. How can I help you today?",
+                "role": "assistant"
+            }
+        }
+    ],
+    "created": 1774530570,
+    "id": "20260326210928d981a39dfaa246b6",
+    "model": "glm-4.5",
+    "object": "chat.completion",
+    "request_id": "twodog20260326qwq",
+    "usage": {
+        "completion_tokens": 24,
+        "completion_tokens_details": {
+            "reasoning_tokens": 1
+        },
+        "prompt_tokens": 616,
+        "prompt_tokens_details": {
+            "cached_tokens": 43
+        },
+        "total_tokens": 640
+    }
+}

@@ -1,0 +1,2 @@
+fitpath = "./runpathfit"
+tcxpath = "./runpathtcx"

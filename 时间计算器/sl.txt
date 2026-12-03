@@ -1,0 +1,52 @@
+stc89
+
+void C6(void)	//@11.0592MHz
+{
+	unsigned char data i;
+
+	_nop_();
+	i = 217;
+	while (--i);
+}
+
+
+
+
+
+stc12
+
+void Delay478us(void)	//@11.0592MHz
+{
+	unsigned char data i, j;
+
+	i = 6;
+	j = 32;
+	do
+	{
+		while (--j);
+	} while (--i);
+}
+
+
+
+
+
+
+
+stc15
+
+void Delay478us(void)	//@11.0592MHz
+{
+	unsigned char data i, j;
+
+	_nop_();
+	_nop_();
+	i = 6;
+	j = 32;
+	do
+	{
+		while (--j);
+	} while (--i);
+}
+
+

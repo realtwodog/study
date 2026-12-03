@@ -1,0 +1,16 @@
+from fit_tool.fit_file import FitFile
+import fit_config
+
+def readFitFile(filename):
+    """ The following code reads all the bytes from a FIT formatted file and then decodes these bytes to
+        create a FIT file object. We then convert the FIT data to a human-readable CSV file.
+    """
+    path = fit_config.fitpath+"/"+filename+".fit"
+    fit_file = FitFile.from_file(path)
+
+    out_path = fit_config.fitpath+"/"+filename+".csv"
+    fit_file.to_csv(out_path)
+
+
+if __name__ == "__main__":
+    readFitFile("run2020-10-01")

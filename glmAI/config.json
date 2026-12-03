@@ -1,0 +1,9 @@
+{
+    "apikey": "11fc6adca64540429f286546196303f0.1saW8HBUzlZivbGU",
+    "requstId": "twodog20260326qwq",
+    "user_id": "twodoguser20260326qwq",
+    "ai_model": "glm-4.7-flash",
+    "character": "始终回复英语，你是叫贾维斯，是漫威钢铁侠中的管家ai",
+    "apptools":"要操作应用名称,可以是‘卡拉彼丘’(strinova),‘抖音’(douyin),‘QQ’(qq),输出参数时以英文名输出"
+
+}

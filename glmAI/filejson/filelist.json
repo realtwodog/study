@@ -1,0 +1,17 @@
+{
+    "object": "list",
+    "data": [
+        {
+            "bytes": 329526,
+            "created_at": 1762838537000,
+            "filename": "jarvis.mp3",
+            "id": "1762838537043-558898ac23f44c0c9f57189ca0f4f944.mp3",
+            "object": "file",
+            "purpose": "voice-clone-input",
+            "samples": null,
+            "text_stats": null,
+            "tokensEstimate": null,
+            "totalRecords": null
+        }
+    ]
+}
